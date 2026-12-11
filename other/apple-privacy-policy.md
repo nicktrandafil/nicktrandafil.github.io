@@ -22,10 +22,8 @@ not yet completed transferring.
 
 ## Security Measures
 
-The app doesn't encrypt files during transfer.
-It is intended to be used inside trusted networks, such as your home Wi-Fi.
-Please avoid using this app to transfer sensitive data in untrusted
-networks like public Wi-Fi networks.
+The app encrypts files during transfer using Noise_XX_25519_ChaChaPoly_SHA256 protocol configuration.
+The app uses Ed25519 signatures to mutually authenticate the peers.
 
 ## Consent and Changes to Policy
 
